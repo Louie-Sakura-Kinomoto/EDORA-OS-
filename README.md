@@ -174,7 +174,7 @@ CPU Mode     : Protected Mode
 Keyboard     : PS/2
 Display      : VGA 80x25
 Terminal     : EDORA VGA 3.1
-Made by      : XIAO LOUIE
+Made by      : KINOMOTO LOUIE
 ```
 
 ---
@@ -568,7 +568,7 @@ Every subsystem is built step-by-step.
 
 ## 👨‍💻 Creator
 
-**XIAO LOUIE**
+**KINOMOTO LOUIE**
 
 Cyber Security • C/C++ Developer • Creator
 
@@ -616,7 +616,7 @@ Interactive Shell
 
 ---
 
-### MADE BY XIAO LOUIE
+### MADE BY KINOMOTO LOUIE
 
 **A young programmer building EDORA OS from scratch.** ❤️
 
@@ -625,7 +625,7 @@ Interactive Shell
 💻 C++ Developer
 🐧 Linux Enthusiast
 ⚙️ EDORA OS Creator
-🚀 EDORA STUDIO
+🚀 EDORA STUDIO (KINOMOTO LOUIE)
 
 <br>
 

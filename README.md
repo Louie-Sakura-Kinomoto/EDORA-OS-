@@ -24,7 +24,7 @@
 
 ## 🚀 About
 
-**EDORA OS** is a personal experimental operating system project created by **XIAO LOUIE**.
+**EDORA OS** is a personal experimental operating system project created by **KINOMOTO LOUIE**.
 
 The project started as a simple C++ OS simulator and is now being developed into a **real BIOS-bootable x86 operating system**.
 
